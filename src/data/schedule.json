@@ -1,0 +1,261 @@
+[
+  {
+    "date": "2025-11-19",
+    "label": "Pré-festival",
+    "sessions": [
+      {
+        "time": "06:00–08:00",
+        "title": "Eco-Jogging",
+        "track": "Sport",
+        "location": "Mairie d’Aného",
+        "description": "Course matinale dans le cadre des activités pré-festival."
+      },
+      {
+        "time": "17:00–18:30",
+        "title": "Film documentaire : « Togoland Projections »",
+        "speaker": "Jürgen Ellinghaus",
+        "track": "Cinéma",
+        "location": "Ciné-place",
+        "description": "Documentaire sur l’histoire coloniale allemande au Togo."
+      },
+      {
+        "time": "18:30–20:00",
+        "title": "Prestation humoristique : « Ma famille 228 »",
+        "track": "Humour",
+        "location": "Ciné-place",
+        "description": "Spectacle humoristique dans le cadre de la soirée cinéma."
+      },
+      {
+        "time": "19:00–23:00",
+        "title": "Soirée cinéma",
+        "track": "Cinéma",
+        "location": "Ciné-place",
+        "description": "Projection de films et animations dans le cadre du pré-festival."
+      }
+    ]
+  },
+  {
+    "date": "2025-11-20",
+    "label": "Jour 1 – Journée du pays invité : Égypte",
+    "sessions": [
+      {
+        "time": "08:00–12:00",
+        "title": "Forum DEL : « Investir dans les collectivités locales »",
+        "track": "Développement économique local",
+        "location": "Salle Sir W (Régina)",
+        "description": "Forum sur le développement économique local et l’investissement dans les collectivités."
+      },
+      {
+        "time": "08:30–16:00",
+        "title": "Atelier d’apprentissage par les pairs : DEL / Marketing territorial",
+        "track": "Atelier",
+        "location": "Salle Sir W (Régina)",
+        "description": "Partage d’expériences entre communes sur le marketing territorial comme levier du développement."
+      },
+      {
+        "time": "09:00–10:15",
+        "title": "Conférence : Les différents rites du calendrier Guin",
+        "track": "Conférence",
+        "location": "Yesuvito",
+        "description": "Présentation par l’Académie du Guingbé sur les rites du calendrier Guin."
+      },
+      {
+        "time": "10:45–12:00",
+        "title": "Conférence : L’année calendaire des Guin, lunaire ou solaire ?",
+        "track": "Conférence",
+        "location": "Mairie d’Aného",
+        "description": "Conférence de l’Académie du Guingbé sur le système calendaire des Guin."
+      },
+      {
+        "time": "15:00–19:00",
+        "title": "Spectacle d’ouverture officielle",
+        "track": "Cérémonie",
+        "location": "Miadjoe",
+        "description": "Prestation d’Olivia The Soprano, invité spécial Agalawal, groupes folkloriques et danseurs de Bassar, mots officiels, défilé de mode, démonstration artistique, remise de trophées d’excellence et de reconnaissance."
+      },
+      {
+        "time": "19:00–23:00",
+        "title": "Show artistique",
+        "track": "Spectacle",
+        "location": "Miadjoe",
+        "description": "Prestation d’artistes et d’humoristes invités."
+      },
+      {
+        "time": "19:00–23:00",
+        "title": "Visite des expositions : « Perles et Pagnes – Égypte Togo »",
+        "track": "Exposition",
+        "location": "Miadjoe / espaces d’exposition",
+        "description": "Exposition autour des perles et pagnes, mettant en avant les liens entre l’Égypte et le Togo."
+      }
+    ]
+  },
+  {
+    "date": "2025-11-21",
+    "label": "Jour 2 – Colloque scientifique : DIVERSITÉS",
+    "sessions": [
+      {
+        "time": "08:00–09:00",
+        "title": "Arrivée et installation des invités et participants",
+        "track": "Accueil",
+        "location": "Mairie d’Aného",
+        "description": "Accueil des participants au colloque scientifique."
+      },
+      {
+        "time": "09:00–09:30",
+        "title": "Cérémonie d’ouverture du colloque scientifique",
+        "track": "Cérémonie",
+        "location": "Mairie d’Aného",
+        "description": "Ouverture officielle du colloque sur le thème « DIVERSITÉS »."
+      },
+      {
+        "time": "10:00–11:00",
+        "title": "Conférence inaugurale : « La civilisation égyptienne et la question de la diversité culturelle en Afrique »",
+        "speaker": "Prof. Akiri Sylla",
+        "track": "Conférence",
+        "location": "Mairie d’Aného",
+        "description": "Conférence inaugurale animée par un égyptologue, modération de Prof. Essohanam Batchana."
+      },
+      {
+        "time": "11:00–12:30",
+        "title": "Panel 1 : Diversité culturelle et cohésion sociale",
+        "track": "Colloque",
+        "location": "Mairie d’Aného",
+        "description": "Interventions sur la diversité culturelle, les conflits communautaires, l’identité et la diversité linguistique. Conférenciers : Prof. Mamadou Bamba, Prof. Abou-Bakari Imorou, Dr Stephen Mouzou, Prof. Bernard Tossou Atchrimi. Modération : Prof. Martin Dossou Gbenouga."
+      },
+      {
+        "time": "12:30–13:30",
+        "title": "Pause déjeuner",
+        "track": "Pause",
+        "location": "Mairie d’Aného",
+        "description": "Pause déjeuner pour les participants du colloque."
+      },
+      {
+        "time": "13:30–14:30",
+        "title": "Table ronde 1 : Diversité culturelle et mondialisation",
+        "track": "Table ronde",
+        "location": "Mairie d’Aného",
+        "description": "Table ronde sur la diversité culturelle face à la mondialisation, avec Prof. Houenoude, Prof. Komi Kouvon, Prof. Akodah Ayewouadan, Dr Max Ahlin Kuakuvi. Modération : Dr Akpé Afi Kuagbenu."
+      },
+      {
+        "time": "14:30–14:50",
+        "title": "Synthèse et conclusion de la table ronde 1",
+        "speaker": "Prof. Gilles Ferréol",
+        "track": "Colloque",
+        "location": "Mairie d’Aného",
+        "description": "Synthèse des échanges, rapporteurs : Dr Essohouna Tanang, Koffitsè Labou."
+      },
+      {
+        "time": "14:50–15:50",
+        "title": "Panel 2 : Les découvertes de la diversité culturelle",
+        "track": "Colloque",
+        "location": "Mairie d’Aného",
+        "description": "Interventions sur les représentations de l’humain, les diversités des territoires fluvio-lagunaires, le pays Bassar, et les femmes dans l’archéologie. Conférenciers : Prof. Gilles Ferréol, Dr Alemdjrodo Kangni, Dr Sadji Gbandey, Prof. Elise Foniyama Ilboudo/Thiombiano. Modération : Prof. Hermann M. K. Akué Adotevi."
+      },
+      {
+        "time": "15:50–17:00",
+        "title": "Table ronde 2 : Diversité comme levier stratégique du marketing territorial et du développement économique local",
+        "track": "Table ronde",
+        "location": "Mairie d’Aného",
+        "description": "Table ronde sur la diversité comme levier de marketing territorial. Conférenciers : Prof. Namoin Yao-Baglo, Prof. Essohana Tontasse et GIZ. Modération : Prof. Coffi Cyprien Aholou."
+      },
+      {
+        "time": "17:00–17:15",
+        "title": "Synthèse et conclusion de la table ronde 2",
+        "speaker": "Prof. Gilles Ferréol",
+        "track": "Colloque",
+        "location": "Mairie d’Aného",
+        "description": "Synthèse des échanges, rapporteurs : Dr Essohouna Tanang, Koffitsè Labou."
+      },
+      {
+        "time": "18:00–19:00",
+        "title": "Prestation humoristique : « Ma famille 228 »",
+        "track": "Humour",
+        "location": "Ciné-place",
+        "description": "Spectacle humoristique ouvert au grand public."
+      },
+      {
+        "time": "19:00–21:00",
+        "title": "Film togolais : « Ahoe »",
+        "speaker": "Angela Aquereburu",
+        "track": "Cinéma",
+        "location": "Ciné-place",
+        "description": "Projection du film togolais « Ahoe » dans le cadre de la soirée cinéma."
+      },
+      {
+        "time": "22:00–23:59",
+        "title": "Prestation des artistes locaux",
+        "track": "Spectacle",
+        "location": "Glidji",
+        "description": "Animations et prestations musicales par des artistes locaux."
+      }
+    ]
+  },
+  {
+    "date": "2025-11-22",
+    "label": "Jour 3 – Journée de la ville associée : Bassar",
+    "sessions": [
+      {
+        "time": "09:00–10:00",
+        "title": "Conférence : Inventer un musée ancré – projet du Musée des Trônes et des Divinités Noires",
+        "track": "Conférence",
+        "location": "Mairie d’Aného",
+        "description": "Focus sur un projet patrimonial ancré dans le territoire de Bassar. Conférenciers : Me Edouard-Robert Aquereburu, Dr Kangni Alemdjrodo. Modération : Elsa Genetay."
+      },
+      {
+        "time": "10:00–12:00",
+        "title": "Exposition-conférence : Le didacticiel profane d’IFA (FA ou AFÃ)",
+        "track": "Exposition",
+        "location": "Mairie d’Aného",
+        "description": "Exposition-conférence inédite de didactique patrimoniale animée par LPP (Gratien Ahouanmenou)."
+      },
+      {
+        "time": "15:00–18:00",
+        "title": "Carnaval et parade dans la ville d’Aného",
+        "track": "Carnaval",
+        "location": "Ville d’Aného",
+        "description": "Défilé carnavalesque dans les rues d’Aného, avec l’école de samba Furtacor du Brésil et des groupes locaux."
+      },
+      {
+        "time": "19:00–00:00",
+        "title": "Grand concert musical",
+        "track": "Concert",
+        "location": "Ville d’Aného",
+        "description": "1ère partie : apothéose du carnaval et démonstrations. 2ème partie : prestations de TOOFAN (Togo), artistes d’Égypte, Senzaa (Togo), Mawoto Tetey, Max, Shad."
+      },
+      {
+        "time": "23:00–03:00",
+        "title": "Soirée mousse et DJ Mix Show",
+        "track": "Soirée",
+        "location": "Plage d’Aného",
+        "description": "Soirée festive en bord de mer avec DJ et animations."
+      }
+    ]
+  },
+  {
+    "date": "2025-11-23",
+    "label": "Jour 4 – Journée de la ville hôte : Aného",
+    "sessions": [
+      {
+        "time": "05:30–06:30",
+        "title": "Mini marathon à la plage",
+        "track": "Sport",
+        "location": "Plage d’Aného",
+        "description": "Course à pied matinale sur la plage."
+      },
+      {
+        "time": "06:00–08:00",
+        "title": "Course de pirogue",
+        "track": "Sport",
+        "location": "Plage d’Aného",
+        "description": "Compétition de pirogues en mer."
+      },
+      {
+        "time": "12:00–15:00",
+        "title": "Déjeuner à la plage : « Yêkê Yêkê en fête »",
+        "track": "Gastronomie",
+        "location": "Miadjoe Beach Resort (Aného)",
+        "description": "Déjeuner-concert avec la prestation d’Afi a Mala et d’autres artistes surprises."
+      }
+    ]
+  }
+]

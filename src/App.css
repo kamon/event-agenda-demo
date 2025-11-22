@@ -1,0 +1,244 @@
+:root {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color-scheme: light dark;
+  color: #111827;
+  background-color: #f3f4f6;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.7rem;
+}
+
+.app-header p {
+  margin: 0;
+  color: #4b5563;
+}
+
+/* Day tabs */
+
+.day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.day-tabs button {
+  border: 1px solid #d1d5db;
+  background: white;
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.day-tabs button.active {
+  background: #111827;
+  color: white;
+  border-color: #111827;
+}
+
+/* Filters */
+
+.filters {
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.filters select {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.375rem;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+}
+
+/* Sessions */
+
+.sessions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.session-card {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+.session-time {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 0.25rem;
+}
+
+.session-title {
+  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+}
+
+.session-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  color: #4b5563;
+  margin-bottom: 0.35rem;
+}
+
+.session-meta span {
+  background: #f3f4f6;
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+}
+
+.session-description {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #374151;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+/* Small screens */
+
+@media (max-width: 600px) {
+  .app {
+    padding: 1rem 0.75rem 2rem;
+  }
+
+  .session-card {
+    padding: 0.8rem 0.85rem;
+  }
+}
+
+
+/* */
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.session-link {
+  text-decoration: none;
+  font-size: 1rem;
+  opacity: 0.6;
+}
+
+.session-link:hover {
+  opacity: 1;
+}
+
+
+/* */
+
+.tabs-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+}
+
+/* Make day tabs scrollable on small screens */
+.day-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (max-width: 640px) {
+  .tabs-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .day-tabs {
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+  }
+}
+
+/* Today pill */
+
+.today-pill {
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  color: #111827;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+  white-space: nowrap;
+}
+
+.today-pill::before {
+  content: "●";
+  font-size: 0.6rem;
+  color: #16a34a; /* green dot */
+}
+
+.today-pill:hover {
+  background: #e5e7eb;
+}
+
+.today-pill.active {
+  background: #111827;
+  color: white;
+  border-color: #111827;
+}
+
+.today-pill.active::before {
+  color: #22c55e;
+}
+
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.session-link {
+  text-decoration: none;
+  font-size: 1rem;
+  opacity: 0.6;
+}
+
+.session-link:hover {
+  opacity: 1;
+}
